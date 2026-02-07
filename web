@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hammerhead Plumbing | Smashing Plumbing Problems</title>
+  <meta name="description" content="Hammerhead Plumbing — Smashing Plumbing Problems. Fast, reliable plumbing repairs, installs, and emergency service." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="pill">Licensed • Insured • Local</span>
+      </div>
+      <div class="topbar-right">
+        <a class="toplink" href="#service-area">Service Area</a>
+        <a class="toplink" href="#contact">Get a Quote</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <!-- Simple text logo placeholder -->
+        <div class="brand-mark" aria-hidden="true">🦈</div>
+        <div class="brand-text">
+          <div class="brand-name">Hammerhead Plumbing</div>
+          <div class="brand-tag">Smashing Plumbing Problems</div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact" class="btn btn-small">Book Now</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#service-area">Service Area</a>
+        <a href="#contact" class="btn">Book Now</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>Fast, clean, reliable plumbing — done right.</h1>
+        <p class="lead">
+          From leaks to installs, Hammerhead Plumbing shows up on time, communicates clearly,
+          and fixes it the first time.
+        </p>
+
+        <div class="cta-row">
+          <a class="btn" href="tel:+15551234567" id="phoneCta">Call (555) 123-4567</a>
+          <a class="btn btn-ghost" href="#contact">Request a Quote</a>
+        </div>
+
+        <div class="trust-row">
+          <div class="trust">
+            <div class="trust-title">Same-day slots</div>
+            <div class="trust-sub">When available</div>
+          </div>
+          <div class="trust">
+            <div class="trust-title">Upfront pricing</div>
+            <div class="trust-sub">No surprises</div>
+          </div>
+          <div class="trust">
+            <div class="trust-title">5-star service</div>
+            <div class="trust-sub">Local reviews</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-inner">
+          <div class="badge">Emergency? We’re on it.</div>
+          <h2>24/7 Emergency Service</h2>
+          <p>Burst pipe, sewer backup, no hot water — call now.</p>
+
+          <ul class="checklist">
+            <li>Leak detection & repairs</li>
+            <li>Water heaters</li>
+            <li>Drain & sewer</li>
+            <li>Fixture installs</li>
+          </ul>
+
+          <a class="btn btn-full" href="tel:+15551234567">Call Now</a>
+          <p class="fineprint">Or text/photos anytime: <strong>(555) 123-4567</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Services</h2>
+        <p>Residential & light commercial plumbing.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <h3>Leak Repairs</h3>
+          <p>Faucets, toilets, supply lines, slab leaks, and more — diagnosed fast and fixed clean.</p>
+        </article>
+        <article class="card">
+          <h3>Drain & Sewer</h3>
+          <p>Clogs cleared, lines inspected, and flow restored. Ask about camera inspections.</p>
+        </article>
+        <article class="card">
+          <h3>Water Heaters</h3>
+          <p>Repair, replacement, tankless installs, flushing, and troubleshooting.</p>
+        </article>
+        <article class="card">
+          <h3>Fixtures & Installs</h3>
+          <p>Sinks, toilets, disposals, showers, hose bibs, valves — installed correctly and tested.</p>
+        </article>
+        <article class="card">
+          <h3>Gas Lines</h3>
+          <p>New lines, repairs, and appliance hook-ups (where permitted). Safety first.</p>
+        </article>
+        <article class="card">
+          <h3>Remodel Support</h3>
+          <p>Rough-in and finish plumbing for kitchens, baths, and additions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us -->
+  <section class="section alt" id="why">
+    <div class="container">
+      <div class="section-head">
+        <h2>Why Hammerhead</h2>
+        <p>We smash the problem — not your budget.</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>What you can expect</h3>
+          <ul class="bullets">
+            <li><strong>Clear communication</strong> before, during, and after the job</li>
+            <li><strong>Clean work</strong> with floor protection and tidy finish</li>
+            <li><strong>Upfront options</strong> so you can choose what fits</li>
+            <li><strong>Warranty-backed repairs</strong> (ask for details)</li>
+          </ul>
+        </div>
+
+        <div class="panel">
+          <h3>Popular calls</h3>
+          <div class="taggrid">
+            <span class="tag">Toilet keeps running</span>
+            <span class="tag">Water heater not hot</span>
+            <span class="tag">Kitchen sink clogged</span>
+            <span class="tag">Low water pressure</span>
+            <span class="tag">Shower valve leaking</span>
+            <span class="tag">Main line backup</span>
+            <span class="tag">Garbage disposal jam</span>
+            <span class="tag">Outdoor spigot leak</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <h2>Customers say</h2>
+        <p>Swap these with your real reviews anytime.</p>
+      </div>
+
+      <div class="reviews">
+        <figure class="review">
+          <blockquote>“Showed up fast, explained everything, and the leak was gone in minutes. Super professional.”</blockquote>
+          <figcaption>— Jessica R.</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>“Upfront pricing and clean work. Our water heater was replaced the same day.”</blockquote>
+          <figcaption>— Mark T.</figcaption>
+        </figure>
+        <figure class="review">
+          <blockquote>“Best plumber I’ve hired. Fixed our drain issue and gave tips to prevent it coming back.”</blockquote>
+          <figcaption>— Danielle S.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service area -->
+  <section class="section alt" id="service-area">
+    <div class="container">
+      <div class="section-head">
+        <h2>Service Area & Hours</h2>
+        <p>Edit this to match your exact cities/coverage.</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>Service Area</h3>
+          <p>
+            Serving <strong>Your City</strong> and surrounding areas within ~30 miles.
+            Not sure? Call and ask — we’ll tell you straight.
+          </p>
+          <div class="mini">
+            <div><strong>Phone:</strong> <a href="tel:+15551234567">(555) 123-4567</a></div>
+            <div><strong>Email:</strong> <a href="mailto:hello@hammerheadplumbing.com">hello@hammerheadplumbing.com</a></div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Hours</h3>
+          <div class="hours">
+            <div><span>Mon–Fri</span><span>8:00am – 6:00pm</span></div>
+            <div><span>Saturday</span><span>9:00am – 2:00pm</span></div>
+            <div><span>Sunday</span><span>Emergency only</span></div>
+          </div>
+          <p class="fineprint">Emergency service available 24/7.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Request a Quote</h2>
+        <p>Send details and we’ll reply ASAP.</p>
+      </div>
+
+      <div class="contact-grid">
+        <form class="form" id="quoteForm">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+
+          <label>
+            Phone
+            <input type="tel" name="phone" placeholder="(555) 123-4567" required>
+          </label>
+
+          <label>
+            Service Needed
+            <select name="service" required>
+              <option value="" selected disabled>Select one</option>
+              <option>Leak Repair</option>
+              <option>Drain / Sewer</option>
+              <option>Water Heater</option>
+              <option>Fixture Install</option>
+              <option>Emergency Service</option>
+              <option>Other</option>
+            </select>
+          </label>
+
+          <label class="full">
+            Message
+            <textarea name="message" rows="5" placeholder="What’s going on? Include address/cross streets if you want."></textarea>
+          </label>
+
+          <div class="form-actions full">
+            <button class="btn" type="submit">Send Request</button>
+            <p class="fineprint">
+              Prefer calling? <a href="tel:+15551234567">(555) 123-4567</a>
+            </p>
+          </div>
+        </form>
+
+        <aside class="contact-card">
+          <h3>What happens next</h3>
+          <ol class="steps">
+            <li>We review your details</li>
+            <li>We call/text you with options</li>
+            <li>We schedule (often same-day)</li>
+          </ol>
+
+          <div class="note">
+            <strong>Tip:</strong> If it’s a leak, snap a photo and include it in your message.
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">Hammerhead Plumbing</div>
+        <div class="footer-sub">Smashing Plumbing Problems</div>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#" id="year"></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
